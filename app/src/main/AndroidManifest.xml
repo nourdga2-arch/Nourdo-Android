@@ -5,6 +5,7 @@
     <application
         android:allowBackup="true"
         android:label="Nourdo"
+        android:icon="@drawable/ic_nourdo"
         android:theme="@android:style/Theme.Material.Light.NoActionBar"
         android:usesCleartextTraffic="false">
         <activity
